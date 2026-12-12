@@ -47,6 +47,9 @@ MEDIA_EXT = (".mp4", ".mkv", ".flv", ".mov", ".avi", ".m4v", ".wmv")
 # 名字里带这些的多半是「一档节目」而不是「一个台」，直播清单里不要
 PROGRAM_HINTS = (" vs ", " vs. ", "full match", "replay", "highlights", "classic match")
 
+# iptv-org 在台名后面打的标记：非全天、锁区、已下线，都不收
+BAD_TAGS = ("[not 24/7]", "[geo-blocked]", "[offline]", "[defunct]", "[discontinued]", "[dead]")
+
 BLOCKLIST = "scripts/blocklist.txt"
 
 
@@ -229,8 +232,8 @@ def main():
         if not tid:
             continue
         low = name.lower()
-        # iptv-org 会标 [Not 24/7]：不是常驻直播，只有赛事时才开
-        if "[not 24/7]" in low:
+        # iptv-org 的标记：非全天 / 锁区 / 已下线
+        if any(t in low for t in BAD_TAGS):
             continue
         # 节目/赛事回放类的命名
         if any(h in " " + low + " " for h in PROGRAM_HINTS):

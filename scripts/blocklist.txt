@@ -3,3 +3,5 @@
 
 American Ninja Warrior          # 循环播一档节目的流，不是电视台
 AntenaPlay Events               # 只有赛事才开，不是常驻直播
+Bicolor+                        # 巴拉圭锁区台（4 条），国内网络必然不通
+Billiard TV                     # 标了 Geo-blocked
