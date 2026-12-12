@@ -1,0 +1,5 @@
+# 补源黑名单：一行一个名字片段（不区分大小写），命中就不收；drop_channels.py 也会按它清理。
+# 加进来的原因写在行尾。
+
+American Ninja Warrior          # 循环播一档节目的流，不是电视台
+AntenaPlay Events               # 只有赛事才开，不是常驻直播

@@ -44,6 +44,28 @@ GROUP_ORDER = ["Sports", "News", "Documentary", "Movies", "Kids", "Entertainment
 
 MEDIA_EXT = (".mp4", ".mkv", ".flv", ".mov", ".avi", ".m4v", ".wmv")
 
+# 名字里带这些的多半是「一档节目」而不是「一个台」，直播清单里不要
+PROGRAM_HINTS = (" vs ", " vs. ", "full match", "replay", "highlights", "classic match")
+
+BLOCKLIST = "scripts/blocklist.txt"
+
+
+def load_blocklist():
+    """人工累计的排除名单：一行一个片段，`#` 后面是注释。"""
+    out = []
+    try:
+        with open(BLOCKLIST, encoding="utf-8") as f:
+            for raw in f:
+                s = raw.strip()
+                if not s or s.startswith("#"):
+                    continue
+                s = s.split("#", 1)[0].strip().lower()
+                if s:
+                    out.append(s)
+    except FileNotFoundError:
+        pass
+    return out
+
 
 def fetch(url, limit=120_000, timeout=10):
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*"})
@@ -194,6 +216,7 @@ def main():
         except ValueError:
             return len(GROUP_ORDER)
 
+    block = load_blocklist()
     seen_id, cand = set(), []
     for name, attrs, url in parse_m3u(up_text):
         if not url.startswith("http"):
@@ -202,13 +225,17 @@ def main():
         if not c or c in have or url in have_urls:
             continue
         tid = (attrs.get("tvg-id") or "").strip()
-        # 没有 tvg-id 的多半是「单个节目 / 活动流」而不是电视台（实测 American Ninja Warrior
-        # 这种循环播一档节目的流就没有 tvg-id），直播频道里不要
+        # 没有 tvg-id 的多半是「单个节目 / 活动流」而不是电视台
         if not tid:
             continue
         low = name.lower()
         # iptv-org 会标 [Not 24/7]：不是常驻直播，只有赛事时才开
         if "[not 24/7]" in low:
+            continue
+        # 节目/赛事回放类的命名
+        if any(h in " " + low + " " for h in PROGRAM_HINTS):
+            continue
+        if any(b in low for b in block):
             continue
         # 剧集/赛季/年份类命名，也是节目不是台
         if re.search(r"\(\s*(19|20)\d{2}\s*\)", name) or re.search(r"\b(season|episode|ep\.)\s*\d+", low):
