@@ -42,6 +42,15 @@ UPSTREAM = [
 # 分类优先级：体育、新闻最缺，先补；其余按需
 GROUP_ORDER = ["Sports", "News", "Documentary", "Movies", "Kids", "Entertainment"]
 
+# iptv-org 的分类名翻成中文：新加进来的台分组名不能中英混排
+GROUP_CN = {
+    "Sports": "体育", "News": "新闻", "Documentary": "纪实", "Movies": "电影",
+    "Kids": "儿童", "Entertainment": "娱乐", "Music": "音乐", "Culture": "文化",
+    "Education": "教育", "Lifestyle": "生活", "Religious": "宗教", "Weather": "天气",
+    "Shopping": "购物", "Travel": "旅行", "Science": "科教", "Auto": "汽车",
+    "Cooking": "美食", "Family": "家庭", "Animation": "动画", "Series": "剧集",
+}
+
 MEDIA_EXT = (".mp4", ".mkv", ".flv", ".mov", ".avi", ".m4v", ".wmv")
 
 # 名字里带这些的多半是「一档节目」而不是「一个台」，直播清单里不要
@@ -274,6 +283,7 @@ def main():
     add = []
     for _, (rk, name, attrs, url), why in passed:
         g = (attrs.get("group-title") or "").strip()
+        g = GROUP_CN.get(g, g)
         tag = "线上补充 · " + g if g else "线上补充"
         logo = (attrs.get("tvg-logo") or "").strip()
         ext = '#EXTINF:-1'
