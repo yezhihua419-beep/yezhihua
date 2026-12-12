@@ -28,6 +28,11 @@ jobs:
       - name: 抓上游、探测新台、写回 builtin.json
         run: python scripts/refresh_tv.py --max-new 8 --max-probe 80
 
+      # 单线台是「一台挂了就彻底看不了」的根因（原来 188 台里 157 台只有一条线）。
+      # 这一步只给它们补第二条，台名用原清单里的写法，客户端按 n:<规范名> 自动并到同一个台。
+      - name: 给单线台补备用线路
+        run: python scripts/add_backups.py --max-backup 6 --max-probe 60
+
       - name: 有变化才提交
         run: |
           git add tv/builtin.json
