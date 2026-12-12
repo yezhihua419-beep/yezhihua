@@ -1,0 +1,27 @@
+name: probe-sports
+
+# 一次性连通性探针：确认托管 runner 的出口能不能拿到 jrkan 的列表、入口页与线路页。
+# 结论落地后本文件连同 sports/probe.mjs 一起删除。
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'sports/probe.mjs'
+      - '.github/workflows/probe-sports.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: 跑探针
+        run: node sports/probe.mjs
