@@ -1,0 +1,40 @@
+name: refresh-tv-sources
+
+# 每天自动给内置清单补新台（只增不删）。
+# 手动跑：仓库 Actions 页面 → refresh-tv-sources → Run workflow。
+on:
+  schedule:
+    - cron: "17 3 * * *"   # 每天 03:17 UTC = 北京时间 11:17
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-tv-sources
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 抓上游、探测新台、写回 builtin.json
+        run: python scripts/refresh_tv.py --max-new 8 --max-probe 80
+
+      - name: 有变化才提交
+        run: |
+          git add tv/builtin.json
+          if git diff --cached --quiet; then
+            echo "这一轮没有新台，不提交"
+            exit 0
+          fi
+          git -c user.name="tv-bot" -c user.email="tv-bot@users.noreply.github.com" \
+              commit -m "tv: 自动补充新台 $(date -u +%F)"
+          git push
