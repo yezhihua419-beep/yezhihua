@@ -1,0 +1,15 @@
+{
+  "version": "0.3.20",
+  "notes": "新增「听」电台：内置 151 个电台、多线路自动选择、全线路失败自动续台与返回上一台、失败线路健康降权、启动恢复上次播放、自定义 HTTPS 电台；修复 AsiaFM 等 HLS 电台起播失败、换线无效与缓冲卡顿：Windows 一律走 hls.js 并放宽预读和重试；修复 Windows 系统托盘图标空白：改用多尺寸合法 ICO 资源并保留 PNG 回退；界面可访问性与快捷操作：修复暗色主色按钮及蓝/青/紫/玫品牌色对比度，正文最小字号统一到 11px，补充焦点描边、减弱动效、Ctrl+K 命令面板与全局快捷键；下载中心支持按作品删除整季，点播看完后自动清理该集缓存；新增云飞影视网页源与「输入网址自动识别片源」（标准苹果CMS与内置网页规则、SSRF 校验、抽样可播才入库）",
+  "publishedAt": "2026-12-23T06:14:39Z",
+  "installer": {
+    "url": "https://gh-proxy.com/https://github.com/yezhihua419-beep/yezhihua/releases/download/desktop-v0.3.20/homestream-desktop-setup-0.3.20-x64.exe",
+    "size": 274534310,
+    "sha256": "48797652fccebdba30481c00107572ef239c84789eb21decfc54bd3b5f4c2a4f"
+  },
+  "portable": {
+    "url": "https://gh-proxy.com/https://github.com/yezhihua419-beep/yezhihua/releases/download/desktop-v0.3.20/homestream-desktop-portable-0.3.20-x64.exe",
+    "size": 274306658,
+    "sha256": "f0b12be3d80272c2a2688a91a938b1c199494e6bdb9ad70ad00d25822eb928eb"
+  }
+}
