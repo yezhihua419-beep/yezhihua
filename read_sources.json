@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "version": "2026-12-25.2",
+  "sources": [
+    { "id": "fanqie", "name": "番茄小说", "enabled": true, "priority": 20 },
+    { "id": "thirdparty", "name": "第三方聚合", "enabled": true, "priority": 15 },
+    { "id": "qimao", "name": "七猫免费小说", "enabled": true, "priority": 10 }
+  ],
+  "thirdPartySites": [
+    { "prefix": "xs", "name": "香书", "enabled": true, "priority": 90 },
+    { "prefix": "bj", "name": "笔尖", "enabled": true, "priority": 80 },
+    { "prefix": "yj", "name": "悠久", "enabled": true, "priority": 70 },
+    { "prefix": "yd", "name": "阅读库", "enabled": true, "priority": 60 },
+    { "prefix": "ms", "name": "梦书", "enabled": true, "priority": 50 },
+    { "prefix": "sg", "name": "速读谷", "enabled": true, "priority": 40 },
+    {
+      "prefix": "my",
+      "name": "蚂蚁文学",
+      "enabled": true,
+      "priority": 95,
+      "timeoutMs": 24000,
+      "parser": "html",
+      "baseUrl": "http://www.uufor.com",
+      "hosts": ["uufor.com"],
+      "search": {
+        "method": "GET",
+        "url": "http://www.uufor.com/search/?searchkey={keyword}",
+        "keyRegex": "txt(\\d+)\\.html",
+        "itemRegex": "(?is)<div class=\"item\">(.*?)<div class=\"clear\"></div>",
+        "linkRegex": "(?is)<dt>\\s*<a[^>]+href=\"([^\"]+)\"[^>]*>(.*?)</a>",
+        "authorRegex": "(?is)<div class=\"btm\">\\s*<a[^>]+>(.*?)</a>",
+        "coverRegex": "(?is)<img[^>]+src=\"([^\"]+)\""
+      },
+      "detail": {
+        "useMeta": true,
+        "urlTemplate": "{base}/read/txt{key}.html"
+      },
+      "toc": {
+        "containerId": "list",
+        "pathRegex": "^/read/\\d+/\\d+\\.html$",
+        "dedupe": "last",
+        "maxPages": 1
+      },
+      "content": {
+        "id": "chaptercontent",
+        "maxPages": 12
+      }
+    }
+  ]
+}

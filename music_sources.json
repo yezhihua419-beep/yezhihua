@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "version": "2026.12.23.1",
+  "updatedAt": "2026-12-23T11:16:06.582Z",
+  "sources": [
+    {
+      "id": "audius",
+      "name": "Audius",
+      "adapter": "audius",
+      "enabled": true,
+      "priority": 90,
+      "baseUrl": "https://api.audius.co/v1",
+      "timeoutMs": 10000,
+      "maxQuality": "320K",
+      "license": "独立音乐人公开授权（以曲目页为准）",
+      "licenseUrl": "https://audius.co/terms",
+      "attribution": "音乐来自 Audius 音乐人",
+      "homepage": "https://audius.co",
+      "note": "公开 API，无需登录；平台 MP3 流（最高 320K），不提供无损",
+      "tags": [
+        "独立",
+        "电子",
+        "公开API"
+      ],
+      "options": {
+        "appName": "HomeStream",
+        "searchPath": "/tracks/search",
+        "streamPath": "/tracks/{trackId}/stream",
+        "pageBase": "https://audius.co"
+      }
+    },
+    {
+      "id": "ccmixter",
+      "name": "ccMixter",
+      "adapter": "ccmixter",
+      "enabled": true,
+      "priority": 85,
+      "baseUrl": "https://ccmixter.org/api",
+      "timeoutMs": 12000,
+      "maxQuality": "FLAC",
+      "license": "Creative Commons（逐曲以 license_url 为准，含非商业条款）",
+      "licenseUrl": "https://ccmixter.org/how-to-attribute",
+      "attribution": "音乐来自 ccMixter 社区创作者",
+      "homepage": "https://ccmixter.org",
+      "note": "公开查询 API，含 MP3 与 FLAC 直链；逐曲核对许可，非商业条款需遵守",
+      "tags": [
+        "CC授权",
+        "混音",
+        "FLAC"
+      ],
+      "options": {
+        "queryPath": "/query",
+        "referer": "https://ccmixter.org/"
+      }
+    },
+    {
+      "id": "fma",
+      "name": "Free Music Archive",
+      "adapter": "fma",
+      "enabled": true,
+      "priority": 75,
+      "baseUrl": "https://freemusicarchive.org",
+      "timeoutMs": 12000,
+      "maxQuality": "320K",
+      "license": "Creative Commons / 免费下载（逐曲以曲目页为准）",
+      "licenseUrl": "https://freemusicarchive.org/about/",
+      "attribution": "音乐来自 Free Music Archive 创作者",
+      "homepage": "https://freemusicarchive.org",
+      "note": "公开搜索页与公开播放流；下载时校验完整文件并保留许可提示",
+      "tags": [
+        "CC授权",
+        "独立",
+        "免费"
+      ],
+      "options": {
+        "searchPath": "/search",
+        "referer": "https://freemusicarchive.org/"
+      }
+    },
+    {
+      "id": "wikimedia",
+      "name": "Wikimedia Commons",
+      "adapter": "wikimedia",
+      "enabled": false,
+      "priority": 70,
+      "baseUrl": "https://commons.wikimedia.org/w/api.php",
+      "timeoutMs": 10000,
+      "maxQuality": "FLAC",
+      "license": "公有领域 / Creative Commons（逐曲以 extmetadata 为准）",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+      "attribution": "音频来自 Wikimedia Commons 贡献者",
+      "homepage": "https://commons.wikimedia.org",
+      "note": "实测中国大陆网络易超时，默认关闭；网络可用时可在远端清单开启",
+      "tags": [
+        "公有领域",
+        "CC授权",
+        "古典"
+      ],
+      "options": {
+        "searchPrefix": "filetype:audio",
+        "userAgent": "HomeStream-Music/1.0 (public audio search)"
+      }
+    },
+    {
+      "id": "jamendo",
+      "name": "Jamendo Music",
+      "adapter": "jamendo",
+      "enabled": false,
+      "priority": 65,
+      "baseUrl": "https://api.jamendo.com/v3.0",
+      "timeoutMs": 10000,
+      "maxQuality": "320K",
+      "license": "Creative Commons（逐曲以曲目页为准）",
+      "licenseUrl": "https://www.jamendo.com/legal/terms",
+      "attribution": "音乐来自 Jamendo 独立音乐人",
+      "homepage": "https://www.jamendo.com",
+      "note": "官方公开 API 需配置 clientId；未配置时默认关闭，配置后只推清单即可开启",
+      "tags": [
+        "CC授权",
+        "独立"
+      ],
+      "options": {
+        "searchPath": "/tracks/",
+        "clientId": ""
+      }
+    },
+    {
+      "id": "internet_archive",
+      "name": "Internet Archive",
+      "adapter": "internet_archive",
+      "enabled": false,
+      "priority": 40,
+      "baseUrl": "https://archive.org",
+      "timeoutMs": 12000,
+      "maxQuality": "FLAC",
+      "license": "公有领域 / 开放许可（逐条以 archive.org 元数据为准）",
+      "licenseUrl": "https://archive.org/about/terms.php",
+      "attribution": "音频来自 Internet Archive 收录条目",
+      "homepage": "https://archive.org",
+      "note": "默认关闭；国内网络可能需代理，公开现场录音/公有领域音频",
+      "tags": [
+        "公有领域",
+        "现场",
+        "默认关闭"
+      ],
+      "options": {
+        "searchPath": "/advancedsearch.php",
+        "metadataPath": "/metadata/{identifier}"
+      }
+    }
+  ]
+}

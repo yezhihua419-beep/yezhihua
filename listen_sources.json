@@ -1,0 +1,4228 @@
+{
+  "schemaVersion": 1,
+  "version": "2026.12.23.2",
+  "updatedAt": "2026-12-23T03:30:45Z",
+  "categories": [
+    {
+      "id": "news",
+      "name": "新闻资讯"
+    },
+    {
+      "id": "music",
+      "name": "音乐"
+    },
+    {
+      "id": "traffic",
+      "name": "交通"
+    },
+    {
+      "id": "culture",
+      "name": "文艺故事"
+    },
+    {
+      "id": "economy",
+      "name": "经济"
+    },
+    {
+      "id": "international",
+      "name": "国际"
+    },
+    {
+      "id": "life",
+      "name": "综合生活"
+    }
+  ],
+  "stations": [
+    {
+      "id": "rb_984551df",
+      "name": "CCTV-13 新闻（伴音）",
+      "category": "news",
+      "region": "全国/网络",
+      "tags": [],
+      "language": "zh",
+      "adult": false,
+      "featured": true,
+      "lines": [
+        {
+          "url": "https://piccpndali.v.myalicdn.com/audio/cctv13_2.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 98,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "CCTV-13 新闻（伴音）"
+      ]
+    },
+    {
+      "id": "rb_835070cd",
+      "name": "中国之声",
+      "category": "news",
+      "region": "全国/网络",
+      "tags": [
+        "news",
+        "中国之声"
+      ],
+      "language": "zh",
+      "adult": false,
+      "featured": true,
+      "lines": [
+        {
+          "url": "https://ls-hw.qtfm.cn/live/15318317/64k.m3u8?format=aac",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "AAC",
+          "priority": 94,
+          "headers": {}
+        },
+        {
+          "url": "https://ngcdn001.cnr.cn/live/zgzs/index.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        },
+        {
+          "url": "https://lhttp.qtfm.cn/live/15318317/64k.mp3",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "MP3",
+          "priority": 20,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "CNR-1 中国之声",
+        "中国之声"
+      ]
+    },
+    {
+      "id": "rb_a09db942",
+      "name": "CNR-3 音乐之声",
+      "category": "music",
+      "region": "全国/网络",
+      "tags": [
+        "music"
+      ],
+      "language": "zh",
+      "adult": false,
+      "featured": true,
+      "lines": [
+        {
+          "url": "https://ngcdn001.cnr.cn/live/yyzs/index.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 93,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "CNR-3 音乐之声"
+      ]
+    },
+    {
+      "id": "rb_24711f7f",
+      "name": "怀集音乐之声",
+      "category": "music",
+      "region": "广东",
+      "tags": [
+        "music"
+      ],
+      "language": "zh",
+      "adult": false,
+      "featured": true,
+      "lines": [
+        {
+          "url": "https://lhttp.qingting.fm/live/4804/64k.mp3",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "MP3",
+          "priority": 90,
+          "headers": {}
+        },
+        {
+          "url": "https://ls-hw.qtfm.cn/live/4804/64k.m3u8?format=aac",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "怀集音乐之声",
+        "怀集音乐之声(AAC)"
+      ]
+    },
+    {
+      "id": "rb_ab0cc7f6",
+      "name": "国际新闻",
+      "category": "news",
+      "region": "全国/网络",
+      "tags": [
+        "information",
+        "news"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://ls-hw.qtfm.cn/live/20500172/64k.m3u8?format=aac",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "AAC",
+          "priority": 94,
+          "headers": {}
+        },
+        {
+          "url": "https://lhttp.qtfm.cn/live/20500172/64k.mp3",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "MP3",
+          "priority": 88,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "国际新闻"
+      ]
+    },
+    {
+      "id": "rb_77f888ca",
+      "name": "清晨音乐台",
+      "category": "music",
+      "region": "广西",
+      "tags": [
+        "music",
+        "pop"
+      ],
+      "language": "zh",
+      "adult": false,
+      "featured": true,
+      "lines": [
+        {
+          "url": "https://ls-hw.qtfm.cn/live/4915/64k.m3u8?format=aac",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "AAC",
+          "priority": 86,
+          "headers": {}
+        },
+        {
+          "url": "https://lhttp.qingting.fm/live/4915/64k.mp3",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "MP3",
+          "priority": 83,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "清晨音乐台(AAC)",
+        "清晨音乐台"
+      ]
+    },
+    {
+      "id": "rb_1328e18b",
+      "name": "AsiaFM亚洲音乐台",
+      "category": "music",
+      "region": "香港",
+      "tags": [
+        "music",
+        "pop"
+      ],
+      "language": "zh",
+      "adult": false,
+      "featured": true,
+      "lines": [
+        {
+          "url": "https://ls-hw.qtfm.cn/live/4581/64k.m3u8?format=aac",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "AAC",
+          "priority": 94,
+          "headers": {}
+        },
+        {
+          "url": "https://live.xmcdn.com/live/764/64.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        },
+        {
+          "url": "https://ls-hw.qtfm.cn/live/4581.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        },
+        {
+          "url": "https://lhttp.qingting.fm/live/4581/64k.mp3",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "MP3",
+          "priority": 20,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "AsiaFM亚洲音乐台(新)",
+        "AsiaFM亚洲音乐台",
+        "AsiaFM亚洲音乐台（HLS）"
+      ]
+    },
+    {
+      "id": "rb_7478cbd8",
+      "name": "CCTV-4中文国际伴音",
+      "category": "news",
+      "region": "全国/网络",
+      "tags": [
+        "news"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://piccpndali.v.myalicdn.com/audio/cctv4_2.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "CCTV-4中文国际伴音"
+      ]
+    },
+    {
+      "id": "rb_dfdabc8c",
+      "name": "891线上音乐台",
+      "category": "music",
+      "region": "全国/网络",
+      "tags": [
+        "internet radio",
+        "music",
+        "pop music"
+      ],
+      "language": "zh",
+      "adult": false,
+      "featured": true,
+      "lines": [
+        {
+          "url": "https://live.fm891.net/192k.aac",
+          "protocol": "https",
+          "bitrate": 192,
+          "codec": "AAC",
+          "priority": 96,
+          "headers": {}
+        },
+        {
+          "url": "https://ls-hw.qtfm.cn/live/20500215/64k.m3u8?format=aac",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "AAC",
+          "priority": 94,
+          "headers": {}
+        },
+        {
+          "url": "https://live.fm891.net/96k.aac",
+          "protocol": "https",
+          "bitrate": 96,
+          "codec": "AAC",
+          "priority": 88,
+          "headers": {}
+        },
+        {
+          "url": "https://lhttp.qtfm.cn/live/20500215/64k.mp3",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "MP3",
+          "priority": 20,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "891线上音乐台 高清",
+        "891线上音乐台",
+        "Fm891线上音乐台"
+      ]
+    },
+    {
+      "id": "rb_0ab8efd5",
+      "name": "德云社相声合集",
+      "category": "culture",
+      "region": "全国/网络",
+      "tags": [
+        "crosstalk",
+        "entertainment"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://stream.zeno.fm/yqawwmweq8mtv",
+          "protocol": "https",
+          "bitrate": 128,
+          "codec": "MP3",
+          "priority": 24,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "德云社相声合集"
+      ]
+    },
+    {
+      "id": "rb_82a2903d",
+      "name": "REPLAY NEWS - 中文 每5分钟播报一次新闻的电台",
+      "category": "news",
+      "region": "辽宁",
+      "tags": [
+        "news"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://replaynewszh.ice.infomaniak.ch/replaynewszh-128.mp3",
+          "protocol": "https",
+          "bitrate": 128,
+          "codec": "MP3",
+          "priority": 80,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "REPLAY NEWS - 中文 每5分钟播报一次新闻的电台"
+      ]
+    },
+    {
+      "id": "rb_7f0d6d5c",
+      "name": "怀旧音乐广播",
+      "category": "music",
+      "region": "安徽",
+      "tags": [
+        "89.5",
+        "895",
+        "music",
+        "地方台",
+        "怀旧",
+        "音乐"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://live.ximalaya.com/radio-first-page-app/live/2629/64.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "怀旧音乐广播"
+      ]
+    },
+    {
+      "id": "rb_2e56033d",
+      "name": "经济之声",
+      "category": "economy",
+      "region": "全国/网络",
+      "tags": [
+        "economics"
+      ],
+      "language": "zh",
+      "adult": false,
+      "featured": true,
+      "lines": [
+        {
+          "url": "https://satellitepull.cnr.cn/live/wxjjzs/playlist.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        },
+        {
+          "url": "https://ngcdn002.cnr.cn/live/jjzs/index.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "CNR-2 经济之声",
+        "经济之声"
+      ]
+    },
+    {
+      "id": "rb_cadbac7a",
+      "name": "新闻听天下",
+      "category": "news",
+      "region": "上海",
+      "tags": [
+        "news"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://rscdn.ajmide.com/r_3067/nglive_3067.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "新闻听天下"
+      ]
+    },
+    {
+      "id": "rb_ba8cf3a2",
+      "name": "两广之声音乐台",
+      "category": "music",
+      "region": "广东",
+      "tags": [
+        "internet radio",
+        "oldies",
+        "music"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://ls-hw.qtfm.cn/live/20500149/64k.m3u8?format=aac",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        },
+        {
+          "url": "https://lhttp.qtfm.cn/live/20500149/64k.mp3",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "MP3",
+          "priority": 75,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "两广之声音乐台",
+        "两广之声音乐台(AAC)"
+      ]
+    },
+    {
+      "id": "rb_e4d04e0a",
+      "name": "PlayFM 89.7",
+      "category": "music",
+      "region": "全国/网络",
+      "tags": [
+        "china",
+        "cn",
+        "far-east"
+      ],
+      "language": "zh",
+      "adult": false,
+      "featured": true,
+      "lines": [
+        {
+          "url": "https://lzlive.vojs.cn/jAmO6Ng/92/live.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "PlayFM 89.7"
+      ]
+    },
+    {
+      "id": "rb_72fa86ec",
+      "name": "雨声轻音乐",
+      "category": "music",
+      "region": "全国/网络",
+      "tags": [
+        "ambient",
+        "instrumental",
+        "relax"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://stream.zeno.fm/689zc32y4x8uv",
+          "protocol": "https",
+          "bitrate": 128,
+          "codec": "MP3",
+          "priority": 24,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "雨声轻音乐"
+      ]
+    },
+    {
+      "id": "rb_948c6e7c",
+      "name": "CCTV-2财经伴音",
+      "category": "news",
+      "region": "全国/网络",
+      "tags": [
+        "tv"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://piccpndali.v.myalicdn.com/audio/cctv2_2.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "CCTV-2财经伴音"
+      ]
+    },
+    {
+      "id": "rb_19e53eff",
+      "name": "HIT FM台北之音",
+      "category": "music",
+      "region": "台湾",
+      "tags": [
+        "music"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://breezeradio.com.cn/proxy/audio?url=https%3A%2F%2Fhitoradio-ott2b2.cdn.hinet.net%2Fott2b2-hitoradio%2Fn1077%2Fplaylist.m3u8",
+          "protocol": "https",
+          "bitrate": 130,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "HIT FM台北之音"
+      ]
+    },
+    {
+      "id": "rb_714279f8",
+      "name": "50首经典古典音乐",
+      "category": "culture",
+      "region": "全国/网络",
+      "tags": [
+        "classic",
+        "classical",
+        "classical music",
+        "instrumental"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://ls-hw.qtfm.cn/live/5022308/64k.m3u8?format=aac",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "AAC",
+          "priority": 94,
+          "headers": {}
+        },
+        {
+          "url": "https://lhttp-hw.qtfm.cn/live/5022308/64k.mp3",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "MP3",
+          "priority": 20,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "50首经典古典音乐"
+      ]
+    },
+    {
+      "id": "rb_47ee61a3",
+      "name": "CCTV-1综合伴音",
+      "category": "news",
+      "region": "全国/网络",
+      "tags": [
+        "full service",
+        "tv"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://piccpndali.v.myalicdn.com/audio/cctv1_2.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "CCTV-1综合伴音"
+      ]
+    },
+    {
+      "id": "rb_424cdc54",
+      "name": "China Plus",
+      "category": "international",
+      "region": "全国/网络",
+      "tags": [],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://sk.cri.cn/am846.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "China Plus"
+      ]
+    },
+    {
+      "id": "rb_b8de6ca8",
+      "name": "听云相声台",
+      "category": "culture",
+      "region": "全国/网络",
+      "tags": [
+        "crosstalk",
+        "entertainment"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://m.tyradio.uk/tyxs.mp3",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "MP3",
+          "priority": 24,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "听云相声台"
+      ]
+    },
+    {
+      "id": "rb_49a3c31b",
+      "name": "CGTN - English",
+      "category": "news",
+      "region": "全国/网络",
+      "tags": [
+        "documentaries",
+        "news",
+        "variety"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://english-livetx.cgtn.com/hls/yypdyyctzb_sd.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "CGTN - English"
+      ]
+    },
+    {
+      "id": "rb_9bc68eed",
+      "name": "80后音悦台",
+      "category": "life",
+      "region": "全国/网络",
+      "tags": [],
+      "language": "zh",
+      "adult": false,
+      "featured": true,
+      "lines": [
+        {
+          "url": "https://live.ximalaya.com/radio-first-page-app/live/2684/64.m3u8?transcode=ts",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "80后音悦台"
+      ]
+    },
+    {
+      "id": "rb_288d0219",
+      "name": "安徽小说评书广播",
+      "category": "culture",
+      "region": "安徽",
+      "tags": [
+        "storytelling"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://ls-hw.qtfm.cn/live/1951/64k.m3u8?format=aac",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        },
+        {
+          "url": "https://lhttp.qtfm.cn/live/1951/64k.mp3",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "MP3",
+          "priority": 20,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "安徽小说评书广播",
+        "安徽小说评书广播(AAC)"
+      ]
+    },
+    {
+      "id": "rb_ecbe92bf",
+      "name": "北京音乐广播",
+      "category": "music",
+      "region": "北京",
+      "tags": [
+        "music",
+        "97.4",
+        "97.4 fm",
+        "pop"
+      ],
+      "language": "zh",
+      "adult": false,
+      "featured": true,
+      "lines": [
+        {
+          "url": "https://ls-hw.qtfm.cn/live/332/64k.m3u8?format=aac",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        },
+        {
+          "url": "https://brtv-radiolive.rbc.cn/alive/fm974.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        },
+        {
+          "url": "https://lhttp.qtfm.cn/live/332/64k.mp3",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "MP3",
+          "priority": 62,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "BRTV北京音乐广播",
+        "北京音乐广播",
+        "北京音乐广播（HLS）"
+      ]
+    },
+    {
+      "id": "rb_d3eda505",
+      "name": "江苏经典流行音乐广播",
+      "category": "music",
+      "region": "江苏",
+      "tags": [
+        "chinese pop"
+      ],
+      "language": "zh",
+      "adult": false,
+      "featured": true,
+      "lines": [
+        {
+          "url": "https://ls-hw.qtfm.cn/live/4938/64k.m3u8?format=aac",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        },
+        {
+          "url": "https://lhttp.qtfm.cn/live/4938/64k.mp3",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "MP3",
+          "priority": 20,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "江苏经典流行音乐广播",
+        "江苏经典流行音乐广播（HLS）"
+      ]
+    },
+    {
+      "id": "rb_ef28ec77",
+      "name": "历史档案",
+      "category": "culture",
+      "region": "全国/网络",
+      "tags": [
+        "history"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://rscdn.ajmide.com/r_3179/nglive_3179.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "历史档案"
+      ]
+    },
+    {
+      "id": "rb_a988490b",
+      "name": ".听梦想FM（原态度电台）",
+      "category": "music",
+      "region": "云南",
+      "tags": [
+        "music",
+        "podcast",
+        "pop"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://live.ximalaya.com/radio-first-page-app/live/1015/64.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        ".听梦想FM（原态度电台）"
+      ]
+    },
+    {
+      "id": "rb_a9354e1c",
+      "name": "动听音乐台",
+      "category": "music",
+      "region": "全国/网络",
+      "tags": [
+        "music"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://ls-hw.qtfm.cn/live/5022107/64k.m3u8?format=aac",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "AAC",
+          "priority": 94,
+          "headers": {}
+        },
+        {
+          "url": "https://lhttp-hw.qtfm.cn/live/5022107/64k.mp3",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "MP3",
+          "priority": 67,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "动听音乐台"
+      ]
+    },
+    {
+      "id": "rb_ce451760",
+      "name": "听云音乐台",
+      "category": "music",
+      "region": "全国/网络",
+      "tags": [
+        "music"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://m.tyradio.uk/radio.mp3",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "MP3",
+          "priority": 67,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "听云音乐台"
+      ]
+    },
+    {
+      "id": "rb_3ce3a55b",
+      "name": "中華衛視 Radio",
+      "category": "news",
+      "region": "香港",
+      "tags": [
+        "chinese music",
+        "classical",
+        "news"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://breezeradio.com.cn/proxy/audio?url=https%3A%2F%2Fstream.zeno.fm%2Fmqk26vrxshstv",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "MP3",
+          "priority": 67,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "中華衛視 Radio"
+      ]
+    },
+    {
+      "id": "rb_5f7ac40f",
+      "name": "北京文艺广播",
+      "category": "culture",
+      "region": "北京",
+      "tags": [
+        "crosstalk",
+        "easy listening",
+        "entertainment"
+      ],
+      "language": "zh",
+      "adult": false,
+      "featured": true,
+      "lines": [
+        {
+          "url": "https://brtv-radiolive.rbc.cn/alive/fm876.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "BRTV北京文艺广播"
+      ]
+    },
+    {
+      "id": "rb_e87de336",
+      "name": "北京新闻广播",
+      "category": "news",
+      "region": "北京",
+      "tags": [
+        "94.5",
+        "94.5 fm",
+        "am828",
+        "news"
+      ],
+      "language": "zh",
+      "adult": false,
+      "featured": true,
+      "lines": [
+        {
+          "url": "https://ls-hw.qtfm.cn/live/339/64k.m3u8?format=aac",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "AAC",
+          "priority": 94,
+          "headers": {}
+        },
+        {
+          "url": "https://brtv-radiolive.rbc.cn/alive/fm945.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        },
+        {
+          "url": "https://lhttp.qtfm.cn/live/339/64k.mp3",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "MP3",
+          "priority": 20,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "北京新闻广播",
+        "BRTV北京新闻广播"
+      ]
+    },
+    {
+      "id": "rb_85cc79df",
+      "name": "故事广播-阿基米德故事会",
+      "category": "culture",
+      "region": "全国/网络",
+      "tags": [
+        "storytelling"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://ls-hw.qtfm.cn/live/20500182/64k.m3u8?format=aac",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "AAC",
+          "priority": 94,
+          "headers": {}
+        },
+        {
+          "url": "https://lhttp.qtfm.cn/live/20500182/64k.mp3",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "MP3",
+          "priority": 66,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "故事广播-阿基米德故事会"
+      ]
+    },
+    {
+      "id": "rb_15b3f8fb",
+      "name": "CCTV-6电影频道伴音",
+      "category": "news",
+      "region": "全国/网络",
+      "tags": [
+        "film",
+        "movie",
+        "tv"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://piccpndali.v.myalicdn.com/audio/cctv6_2.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "CCTV-6电影频道伴音"
+      ]
+    },
+    {
+      "id": "rb_6d83cb72",
+      "name": "北京交通广播",
+      "category": "traffic",
+      "region": "北京",
+      "tags": [
+        "103.9",
+        "103.9 fm",
+        "entertainment",
+        "music",
+        "traffic radio broadcast"
+      ],
+      "language": "zh",
+      "adult": false,
+      "featured": true,
+      "lines": [
+        {
+          "url": "https://ls-hw.qtfm.cn/live/336/64k.m3u8?format=aac",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        },
+        {
+          "url": "https://brtv-radiolive.rbc.cn/alive/fm1039.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        },
+        {
+          "url": "https://lhttp.qingting.fm/live/336/64k.mp3",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "MP3",
+          "priority": 65,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "北京交通广播",
+        "北京交通广播(AAC)",
+        "BRTV北京交通广播"
+      ]
+    },
+    {
+      "id": "rb_0c2da55a",
+      "name": "上海经典音乐广播 FM94.7",
+      "category": "culture",
+      "region": "上海",
+      "tags": [
+        "classical"
+      ],
+      "language": "zh",
+      "adult": false,
+      "featured": true,
+      "lines": [
+        {
+          "url": "https://ls-hw.qtfm.cn/live/267/64k.m3u8?format=aac",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "AAC",
+          "priority": 94,
+          "headers": {}
+        },
+        {
+          "url": "https://lhttp-hw.qtfm.cn/live/267/64k.mp3",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "MP3",
+          "priority": 65,
+          "headers": {}
+        },
+        {
+          "url": "https://lhttp.qingting.fm/live/267/64k.mp3?listening-from-radio-garden=1696445196",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "MP3",
+          "priority": 56,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "上海经典音乐广播 FM94.7",
+        "SDBA Classics 94.7 Shanghai"
+      ]
+    },
+    {
+      "id": "rb_7dc7dea1",
+      "name": "上海流行音乐广播 动感101 FM101.7",
+      "category": "music",
+      "region": "上海",
+      "tags": [
+        "music"
+      ],
+      "language": "zh",
+      "adult": false,
+      "featured": true,
+      "lines": [
+        {
+          "url": "https://ls-hw.qtfm.cn/live/274/64k.m3u8?format=aac",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        },
+        {
+          "url": "https://lhttp.qingting.fm/live/274/64k.mp3",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "MP3",
+          "priority": 61,
+          "headers": {}
+        },
+        {
+          "url": "https://lhttp-hw.qtfm.cn/live/274/64k.mp3",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "MP3",
+          "priority": 58,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "上海流行音乐广播 动感101 FM101.7(AAC)",
+        "Shanghai FM 101 上海动感101",
+        "上海流行音乐广播 动感101 FM101.7"
+      ]
+    },
+    {
+      "id": "rb_85bd17c9",
+      "name": "星空电台 STAR RADIO",
+      "category": "music",
+      "region": "全国/网络",
+      "tags": [
+        "music"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://ls-hw.qtfm.cn/live/5022379/64k.m3u8?format=aac",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "AAC",
+          "priority": 94,
+          "headers": {}
+        },
+        {
+          "url": "https://lhttp-hw.qtfm.cn/live/5022379/64k.mp3",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "MP3",
+          "priority": 65,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "星空电台 STAR RADIO"
+      ]
+    },
+    {
+      "id": "rb_c06b59ff",
+      "name": "CMG环球资讯广播",
+      "category": "news",
+      "region": "全国/网络",
+      "tags": [],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://sk.cri.cn/905.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "CMG环球资讯广播"
+      ]
+    },
+    {
+      "id": "rb_393397dc",
+      "name": "HardBestFM-Hardcore",
+      "category": "music",
+      "region": "全国/网络",
+      "tags": [
+        "hardcore",
+        "hardstyle"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://fm.hardbest.cn/listen/hardcore/radio.mp3",
+          "protocol": "https",
+          "bitrate": 192,
+          "codec": "MP3",
+          "priority": 65,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "HardBestFM-Hardcore"
+      ]
+    },
+    {
+      "id": "rb_b3b8f4df",
+      "name": "台海新闻",
+      "category": "news",
+      "region": "全国/网络",
+      "tags": [
+        "news"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://rscdn.ajmide.com/r_3133/nglive_3133.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "台海新闻"
+      ]
+    },
+    {
+      "id": "rb_9f746b61",
+      "name": "AsiaFM亚洲经典台",
+      "category": "music",
+      "region": "香港",
+      "tags": [
+        "music"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://ls-hw.qtfm.cn/live/5021912/64k.m3u8?format=aac",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "AAC",
+          "priority": 94,
+          "headers": {}
+        },
+        {
+          "url": "https://lhttp.qingting.fm/live/5021912/64k.mp3",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "MP3",
+          "priority": 20,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "AsiaFM亚洲经典台"
+      ]
+    },
+    {
+      "id": "rb_be0fc56b",
+      "name": "Russian Chinese Music Radio 俄中音乐台",
+      "category": "music",
+      "region": "全国/网络",
+      "tags": [
+        "chinese",
+        "chinese pop",
+        "russian",
+        "russian pop"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://stream.zeno.fm/txtltqtgns3vv",
+          "protocol": "https",
+          "bitrate": 128,
+          "codec": "MP3",
+          "priority": 24,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "Russian Chinese Music Radio 俄中音乐台"
+      ]
+    },
+    {
+      "id": "rb_c114d020",
+      "name": "军事新闻",
+      "category": "news",
+      "region": "全国/网络",
+      "tags": [
+        "internet radio"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://rscdn.ajmide.com/r_3124/nglive_3124.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "军事新闻"
+      ]
+    },
+    {
+      "id": "rb_4c6f028a",
+      "name": "上海经典金曲广播 FM103.7",
+      "category": "music",
+      "region": "上海",
+      "tags": [],
+      "language": "zh",
+      "adult": false,
+      "featured": true,
+      "lines": [
+        {
+          "url": "https://ls-hw.qtfm.cn/live/273/64k.m3u8?format=aac",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "AAC",
+          "priority": 94,
+          "headers": {}
+        },
+        {
+          "url": "https://lhttp-hw.qtfm.cn/live/273/64k.mp3",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "MP3",
+          "priority": 63,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "上海经典金曲广播 FM103.7"
+      ]
+    },
+    {
+      "id": "rb_a5728087",
+      "name": "社会新闻",
+      "category": "news",
+      "region": "全国/网络",
+      "tags": [
+        "news"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://rscdn.ajmide.com/r_3098/nglive_3098.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "社会新闻"
+      ]
+    },
+    {
+      "id": "rb_143b4f95",
+      "name": "CCTV-8电视剧伴音",
+      "category": "news",
+      "region": "全国/网络",
+      "tags": [
+        "tv"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://piccpndali.v.myalicdn.com/audio/cctv8_2.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "CCTV-8电视剧伴音"
+      ]
+    },
+    {
+      "id": "rb_ef5a00a5",
+      "name": "CNR-15 中国交通广播",
+      "category": "traffic",
+      "region": "全国/网络",
+      "tags": [
+        "traffic"
+      ],
+      "language": "zh",
+      "adult": false,
+      "featured": true,
+      "lines": [
+        {
+          "url": "https://ngcdn002.cnr.cn/live/gsgljtgb/index.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "CNR-15 中国交通广播"
+      ]
+    },
+    {
+      "id": "rb_afc77bb3",
+      "name": "HardBestFM",
+      "category": "music",
+      "region": "全国/网络",
+      "tags": [
+        "hardcore",
+        "hardstyle"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://fm.hardbest.cn/listen/hardstyle/radio.mp3",
+          "protocol": "https",
+          "bitrate": 192,
+          "codec": "MP3",
+          "priority": 63,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "HardBestFM"
+      ]
+    },
+    {
+      "id": "rb_751de35b",
+      "name": "Big B Radio亚洲音乐台",
+      "category": "music",
+      "region": "辽宁",
+      "tags": [
+        "music",
+        "pop",
+        "rock"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://antares.dribbcast.com/proxy/apop?mp=/s",
+          "protocol": "https",
+          "bitrate": 128,
+          "codec": "MP3",
+          "priority": 62,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "Big B Radio亚洲音乐台"
+      ]
+    },
+    {
+      "id": "rb_2a196f5e",
+      "name": "广东音乐之声",
+      "category": "music",
+      "region": "广东",
+      "tags": [
+        "music"
+      ],
+      "language": "zh",
+      "adult": false,
+      "featured": true,
+      "lines": [
+        {
+          "url": "https://ls-hw.qtfm.cn/live/1260/64k.m3u8?format=aac",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        },
+        {
+          "url": "https://lhttp.qtfm.cn/live/1260/64k.mp3",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "MP3",
+          "priority": 61,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "广东音乐之声",
+        "广东音乐之声(AAC)"
+      ]
+    },
+    {
+      "id": "rb_1b74f18b",
+      "name": "馒头说·历史的温度",
+      "category": "culture",
+      "region": "全国/网络",
+      "tags": [
+        "history"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://rscdn.ajmide.com/r_3172/nglive_3172.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "馒头说·历史的温度"
+      ]
+    },
+    {
+      "id": "rb_9d277131",
+      "name": "CCTV-15音乐伴音",
+      "category": "news",
+      "region": "全国/网络",
+      "tags": [
+        "music"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://piccpndali.v.myalicdn.com/audio/cctv15_2.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "CCTV-15音乐伴音"
+      ]
+    },
+    {
+      "id": "rb_ba6847f1",
+      "name": "CCTV-5体育伴音",
+      "category": "news",
+      "region": "全国/网络",
+      "tags": [
+        "sports",
+        "tv"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://piccpndali.v.myalicdn.com/audio/cctv5_2.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "CCTV-5体育伴音"
+      ]
+    },
+    {
+      "id": "rb_a01ba6df",
+      "name": "CCTV-9纪录伴音",
+      "category": "news",
+      "region": "全国/网络",
+      "tags": [
+        "culture",
+        "documentary",
+        "science",
+        "tv"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://piccpndali.v.myalicdn.com/audio/cctv9_2.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "CCTV-9纪录伴音"
+      ]
+    },
+    {
+      "id": "rb_a96edcea",
+      "name": "佛山电台真爱946",
+      "category": "news",
+      "region": "广东",
+      "tags": [
+        "information"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://radiopull.radiofoshan.com.cn/live/1400389414_BSID_46_audio.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "佛山电台真爱946"
+      ]
+    },
+    {
+      "id": "rb_be3f02ca",
+      "name": "广东珠江经济台",
+      "category": "economy",
+      "region": "广东",
+      "tags": [
+        "economics",
+        "economy"
+      ],
+      "language": "zh",
+      "adult": false,
+      "featured": true,
+      "lines": [
+        {
+          "url": "https://ls-hw.qtfm.cn/live/1259/64k.m3u8?format=aac",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        },
+        {
+          "url": "https://lhttp.qtfm.cn/live/1259/64k.mp3",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "MP3",
+          "priority": 56,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "广东珠江经济台（HLS）",
+        "广东珠江经济台"
+      ]
+    },
+    {
+      "id": "rb_a5bffcf2",
+      "name": "雨声",
+      "category": "life",
+      "region": "全国/网络",
+      "tags": [
+        "ambient",
+        "relax",
+        "relaxing",
+        "sleep"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://stream.zeno.fm/ckptaagp6x8uv",
+          "protocol": "https",
+          "bitrate": 128,
+          "codec": "MP3",
+          "priority": 24,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "雨声"
+      ]
+    },
+    {
+      "id": "rb_041fd8c1",
+      "name": "河南戏曲广播",
+      "category": "culture",
+      "region": "河南",
+      "tags": [
+        "entertainment"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://stream.hndt.com/live/yule/playlist.m3u8",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "河南戏曲广播"
+      ]
+    },
+    {
+      "id": "rb_46324bd9",
+      "name": "深圳飞扬971 FM97.1",
+      "category": "music",
+      "region": "广东",
+      "tags": [
+        "chinese music",
+        "guangzhou info",
+        "china",
+        "guangdong",
+        "music",
+        "shenzhen"
+      ],
+      "language": "zh",
+      "adult": false,
+      "featured": true,
+      "lines": [
+        {
+          "url": "https://ls-hw.qtfm.cn/live/1271/64k.m3u8?format=aac",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "AAC",
+          "priority": 94,
+          "headers": {}
+        },
+        {
+          "url": "https://satellitepull.cnr.cn/live/wxszfy971/playlist.m3u8",
+          "protocol": "https",
+          "bitrate": 228,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        },
+        {
+          "url": "https://lhttp.qtfm.cn/live/1271/64k.mp3",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "MP3",
+          "priority": 20,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "Shenzhen Music Radio 深圳飞扬971",
+        "深圳飞扬971 FM97.1"
+      ]
+    },
+    {
+      "id": "rb_63b86021",
+      "name": "云梦音乐台",
+      "category": "music",
+      "region": "全国/网络",
+      "tags": [
+        "internet radio",
+        "music"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://ls-hw.qtfm.cn/live/20500187/64k.m3u8?format=aac",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        },
+        {
+          "url": "https://lhttp.qtfm.cn/live/20500187/64k.mp3",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "MP3",
+          "priority": 20,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "云梦音乐台",
+        "云梦音乐台（HLS）"
+      ]
+    },
+    {
+      "id": "rb_eefb1d6f",
+      "name": "CNR-1 中国之声",
+      "category": "news",
+      "region": "全国/网络",
+      "tags": [
+        "information",
+        "news"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://ls-hw.qtfm.cn/live/15318317/64k.m3u8?format=aac",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "CNR-1 中国之声(AAC)"
+      ]
+    },
+    {
+      "id": "rb_33427e29",
+      "name": "佛山电台FM94.6真爱946",
+      "category": "music",
+      "region": "广东",
+      "tags": [],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://radiopull.radiofoshan.com.cn/live/1400389414_BSID_42_audio.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "佛山电台FM94.6真爱946"
+      ]
+    },
+    {
+      "id": "rb_289cf6b5",
+      "name": "佛山南海广播",
+      "category": "music",
+      "region": "广东",
+      "tags": [
+        "music"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://radiopull.radiofoshan.com.cn/live/1400820947_BSID_42_audio.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "佛山南海广播"
+      ]
+    },
+    {
+      "id": "rb_6507f33a",
+      "name": "情感电台",
+      "category": "life",
+      "region": "全国/网络",
+      "tags": [],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://rscdn.ajmide.com/r_3131/nglive_3131.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "情感电台"
+      ]
+    },
+    {
+      "id": "rb_e61c1b4f",
+      "name": "刑警803",
+      "category": "life",
+      "region": "全国/网络",
+      "tags": [
+        "radio drama"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://rscdn.ajmide.com/r_3827/ng3827.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "刑警803"
+      ]
+    },
+    {
+      "id": "rb_af4a754c",
+      "name": "休息音乐🎶",
+      "category": "music",
+      "region": "全国/网络",
+      "tags": [
+        "music"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://az1.mediacp.eu/listen/airport-lounge-radio/radio.mp3",
+          "protocol": "https",
+          "bitrate": 128,
+          "codec": "MP3",
+          "priority": 57,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "休息音乐🎶"
+      ]
+    },
+    {
+      "id": "rb_28c77f6f",
+      "name": "CCTV-10科教伴音",
+      "category": "news",
+      "region": "全国/网络",
+      "tags": [
+        "education",
+        "educational",
+        "tv"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://piccpndali.v.myalicdn.com/audio/cctv10_2.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "CCTV-10科教伴音"
+      ]
+    },
+    {
+      "id": "rb_e67cf735",
+      "name": "CCTV-12社会与法伴音",
+      "category": "news",
+      "region": "全国/网络",
+      "tags": [
+        "tv"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://piccpndali.v.myalicdn.com/audio/cctv12_2.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "CCTV-12社会与法伴音"
+      ]
+    },
+    {
+      "id": "rb_6fc00fa2",
+      "name": "CCTV-4中文国际欧洲伴音",
+      "category": "news",
+      "region": "全国/网络",
+      "tags": [
+        "news"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://piccpndali.v.myalicdn.com/audio/cctveurope_2.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "CCTV-4中文国际欧洲伴音"
+      ]
+    },
+    {
+      "id": "rb_46c79dfa",
+      "name": "Fred Film Radio(中文)",
+      "category": "culture",
+      "region": "吉林",
+      "tags": [
+        "culture",
+        "film",
+        "movie"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://s10.webradio-hosting.com/proxy/fredradiocn/stream",
+          "protocol": "https",
+          "bitrate": 128,
+          "codec": "MP3",
+          "priority": 57,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "Fred Film Radio(中文)"
+      ]
+    },
+    {
+      "id": "rb_1ae419ad",
+      "name": "广东股市广播",
+      "category": "economy",
+      "region": "广东",
+      "tags": [
+        "economics"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://ls-hw.qtfm.cn/live/4847/64k.m3u8?format=aac",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "AAC",
+          "priority": 94,
+          "headers": {}
+        },
+        {
+          "url": "https://lhttp.qtfm.cn/live/4847/64k.mp3",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "MP3",
+          "priority": 56,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "广东股市广播"
+      ]
+    },
+    {
+      "id": "rb_e997777b",
+      "name": "河北交通广播",
+      "category": "traffic",
+      "region": "河北",
+      "tags": [
+        "traffic radio broadcast"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://radio.pull.hebtv.com/live/hebjt.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "河北交通广播"
+      ]
+    },
+    {
+      "id": "rb_f1a9186a",
+      "name": "新疆音乐广播",
+      "category": "music",
+      "region": "新疆",
+      "tags": [
+        "electronic",
+        "music",
+        "pop",
+        "rock"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://live.ximalaya.com/radio-first-page-app/live/1364/64.m3u8?transcode=ts",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "新疆音乐广播"
+      ]
+    },
+    {
+      "id": "rb_7c4fb276",
+      "name": "中文课程朗读",
+      "category": "life",
+      "region": "山东",
+      "tags": [
+        "educational"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://stream.zeno.fm/rnxvrexlnajvv",
+          "protocol": "https",
+          "bitrate": 128,
+          "codec": "MP3",
+          "priority": 24,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "中文课程朗读"
+      ]
+    },
+    {
+      "id": "rb_566e2af5",
+      "name": "Radio Maria Chinese",
+      "category": "life",
+      "region": "全国/网络",
+      "tags": [
+        "catholic",
+        "christian"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://onair7.xdevel.com/proxy/xautocloud_nwct_1310?mp=/;stream/",
+          "protocol": "https",
+          "bitrate": 128,
+          "codec": "MP3",
+          "priority": 56,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "Radio Maria Chinese"
+      ]
+    },
+    {
+      "id": "rb_4aac235c",
+      "name": "巴赫电台",
+      "category": "culture",
+      "region": "全国/网络",
+      "tags": [
+        "classical"
+      ],
+      "language": "zh",
+      "adult": false,
+      "featured": true,
+      "lines": [
+        {
+          "url": "https://rscdn.ajmide.com/r_3146/nglive_3146.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "巴赫电台"
+      ]
+    },
+    {
+      "id": "rb_5562c062",
+      "name": "广东交通之声",
+      "category": "traffic",
+      "region": "广东",
+      "tags": [
+        "traffic",
+        "羊城交通广播"
+      ],
+      "language": "zh",
+      "adult": false,
+      "featured": true,
+      "lines": [
+        {
+          "url": "https://ls-hw.qtfm.cn/live/1262/64k.m3u8?format=aac",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "AAC",
+          "priority": 94,
+          "headers": {}
+        },
+        {
+          "url": "https://lhttp.qtfm.cn/live/1262/64k.mp3",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "MP3",
+          "priority": 55,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "广东交通之声"
+      ]
+    },
+    {
+      "id": "rb_f7fab6a3",
+      "name": "韩国音乐台",
+      "category": "music",
+      "region": "全国/网络",
+      "tags": [
+        "music",
+        "pop"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://stream.zeno.fm/r0tbse9jnbptv",
+          "protocol": "https",
+          "bitrate": 128,
+          "codec": "MP3",
+          "priority": 24,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "韩国音乐台"
+      ]
+    },
+    {
+      "id": "rb_f8df1bbf",
+      "name": "恐怖在線（周一至周五23:11）",
+      "category": "culture",
+      "region": "香港",
+      "tags": [
+        "storytelling"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://acast01.kolorboxlab.com/radio/8010/radio.mp3",
+          "protocol": "https",
+          "bitrate": 128,
+          "codec": "MP3",
+          "priority": 55,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "恐怖在線（周一至周五23:11）"
+      ]
+    },
+    {
+      "id": "rb_223f894d",
+      "name": "上海第一财经广播 FM90.9",
+      "category": "economy",
+      "region": "上海",
+      "tags": [],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://ls-hw.qtfm.cn/live/276/64k.m3u8?format=aac",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "AAC",
+          "priority": 94,
+          "headers": {}
+        },
+        {
+          "url": "https://lhttp-hw.qtfm.cn/live/276/64k.mp3",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "MP3",
+          "priority": 55,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "上海第一财经广播 FM90.9"
+      ]
+    },
+    {
+      "id": "rb_2dd8574f",
+      "name": "四川音乐广播",
+      "category": "music",
+      "region": "四川",
+      "tags": [
+        "music",
+        "pop"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://ls-hw.qtfm.cn/live/1110/64k.m3u8?format=aac",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "AAC",
+          "priority": 94,
+          "headers": {}
+        },
+        {
+          "url": "https://lhttp.qtfm.cn/live/1110/64k.mp3",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "MP3",
+          "priority": 55,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "四川音乐广播"
+      ]
+    },
+    {
+      "id": "rb_5c54c0dd",
+      "name": "音乐家推荐",
+      "category": "culture",
+      "region": "全国/网络",
+      "tags": [
+        "classical"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://rscdn.ajmide.com/r_3832/nglive_3832.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "音乐家推荐"
+      ]
+    },
+    {
+      "id": "rb_fdd2ed7c",
+      "name": "东方卫视伴音",
+      "category": "life",
+      "region": "上海",
+      "tags": [],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://piccpndali.v.myalicdn.com/audio/dongfang_2.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "东方卫视伴音"
+      ]
+    },
+    {
+      "id": "rb_420e2393",
+      "name": "河南交通广播",
+      "category": "traffic",
+      "region": "河南",
+      "tags": [
+        "traffic"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://stream.hndt.com/live/jiaotong/playlist.m3u8",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "河南交通广播"
+      ]
+    },
+    {
+      "id": "rb_53ec59f3",
+      "name": "济南故事广播",
+      "category": "culture",
+      "region": "山东",
+      "tags": [
+        "culture",
+        "educational",
+        "science",
+        "storytelling",
+        "talk"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://ls-hw.qtfm.cn/live/1672/64k.m3u8?format=aac",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "AAC",
+          "priority": 94,
+          "headers": {}
+        },
+        {
+          "url": "https://lhttp.qtfm.cn/live/1672/64k.mp3",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "MP3",
+          "priority": 54,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "济南故事广播"
+      ]
+    },
+    {
+      "id": "rb_bbf759be",
+      "name": "Phate Radio 飛特電台 - anime, games and pop",
+      "category": "music",
+      "region": "全国/网络",
+      "tags": [
+        "anime",
+        "music"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://phate.io/listen",
+          "protocol": "https",
+          "bitrate": 192,
+          "codec": "MP3",
+          "priority": 54,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "Phate Radio 飛特電台 - anime, games and pop"
+      ]
+    },
+    {
+      "id": "rb_c1e9b8db",
+      "name": "Tiktok网络电台-英语频道",
+      "category": "music",
+      "region": "湖南",
+      "tags": [
+        "music"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://stream.zeno.fm/advmk81bu68uv",
+          "protocol": "https",
+          "bitrate": 128,
+          "codec": "MP3",
+          "priority": 24,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "Tiktok网络电台-英语频道"
+      ]
+    },
+    {
+      "id": "rb_b95d71a1",
+      "name": "河南新闻广播",
+      "category": "news",
+      "region": "河南",
+      "tags": [
+        "news"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://stream.hndt.com/live/xinwen/playlist.m3u8",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "河南新闻广播"
+      ]
+    },
+    {
+      "id": "rb_246f65be",
+      "name": "听梦想FM",
+      "category": "music",
+      "region": "云南",
+      "tags": [
+        "internet radio",
+        "music"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://ls-hw.qtfm.cn/live/4917/64k.m3u8?format=aac",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "AAC",
+          "priority": 94,
+          "headers": {}
+        },
+        {
+          "url": "https://lhttp-hw.qtfm.cn/live/4917/64k.mp3",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "MP3",
+          "priority": 53,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "听梦想FM"
+      ]
+    },
+    {
+      "id": "rb_315b2172",
+      "name": "CCTV-3综艺伴音",
+      "category": "news",
+      "region": "全国/网络",
+      "tags": [
+        "entertainment"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://piccpndali.v.myalicdn.com/audio/cctv3_2.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "CCTV-3综艺伴音"
+      ]
+    },
+    {
+      "id": "rb_1bd95c33",
+      "name": "CCTV-4中文国际美洲伴音",
+      "category": "news",
+      "region": "全国/网络",
+      "tags": [
+        "news"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://piccpndali.v.myalicdn.com/audio/cctvamerica_2.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "CCTV-4中文国际美洲伴音"
+      ]
+    },
+    {
+      "id": "rb_9242b993",
+      "name": "CGTN TV audio 伴音",
+      "category": "news",
+      "region": "北京",
+      "tags": [
+        "news"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://hlspackager.akamaized.net/live/DB/CGTN_ENGLISH/HLS/CGTN_ENGLISH-mp4a_128000_eng=20000.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "CGTN TV audio 伴音"
+      ]
+    },
+    {
+      "id": "rb_8e75147d",
+      "name": "和谐铁路之声",
+      "category": "music",
+      "region": "北京",
+      "tags": [
+        "music"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://stream.zeno.fm/gzsk9r47sc9uv",
+          "protocol": "https",
+          "bitrate": 128,
+          "codec": "MP3",
+          "priority": 24,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "和谐铁路之声"
+      ]
+    },
+    {
+      "id": "rb_ec033ee7",
+      "name": "河北音乐广播",
+      "category": "music",
+      "region": "河北",
+      "tags": [
+        "music",
+        "oldies"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://radio.pull.hebtv.com/live/hebyy.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "河北音乐广播"
+      ]
+    },
+    {
+      "id": "rb_764949b0",
+      "name": "科技情报站",
+      "category": "life",
+      "region": "全国/网络",
+      "tags": [
+        "internet radio",
+        "science"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://rscdn.ajmide.com/r_3144/nglive_3144.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "科技情报站"
+      ]
+    },
+    {
+      "id": "rb_016e4d73",
+      "name": "辽宁之声",
+      "category": "news",
+      "region": "辽宁",
+      "tags": [
+        "news"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://rscdn.ajmide.com/r_1118/nglive_1118.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "辽宁之声"
+      ]
+    },
+    {
+      "id": "rb_9936ad1a",
+      "name": "蒙古之声",
+      "category": "international",
+      "region": "北京",
+      "tags": [
+        "international"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://api.xmgspace.me/api/vom-latest/",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "MP3",
+          "priority": 52,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "蒙古之声"
+      ]
+    },
+    {
+      "id": "rb_189d86d1",
+      "name": "Bridge Radio - 华语 HITS",
+      "category": "music",
+      "region": "辽宁",
+      "tags": [
+        "music",
+        "oldies"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://streaming.live365.com/a57743_2",
+          "protocol": "https",
+          "bitrate": 320,
+          "codec": "AAC+",
+          "priority": 52,
+          "headers": {}
+        },
+        {
+          "url": "https://das-edge11-live365-dal03.cdnstream.com/a57743_2",
+          "protocol": "https",
+          "bitrate": 320,
+          "codec": "AAC+",
+          "priority": 50,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "Bridge Radio - 华语 HITS （2）",
+        "Bridge Radio - 华语 HITS"
+      ]
+    },
+    {
+      "id": "rb_27f9f23e",
+      "name": "CityFM城市音乐台",
+      "category": "music",
+      "region": "广西",
+      "tags": [
+        "流行音乐"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://ls-hw.qtfm.cn/live/20500153/64k.m3u8?format=aac",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "AAC",
+          "priority": 94,
+          "headers": {}
+        },
+        {
+          "url": "https://lhttp.qingting.fm/live/20500153/64k.mp3",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "MP3",
+          "priority": 52,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "CityFM城市音乐台"
+      ]
+    },
+    {
+      "id": "rb_d5bbb304",
+      "name": "Heart FM冰城102.6·哈尔滨古典音乐广播",
+      "category": "culture",
+      "region": "黑龙江",
+      "tags": [
+        "classical",
+        "music",
+        "pop"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://stream.hrbtv.net/gdpl/playlist.m3u8",
+          "protocol": "https",
+          "bitrate": 48,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "Heart FM冰城102.6·哈尔滨古典音乐广播"
+      ]
+    },
+    {
+      "id": "rb_502c4c90",
+      "name": "90.7mixfm",
+      "category": "music",
+      "region": "全国/网络",
+      "tags": [],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://ls-hw.qtfm.cn/live/15318146/64k.m3u8?format=aac",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "AAC",
+          "priority": 94,
+          "headers": {}
+        },
+        {
+          "url": "https://lhttp.qingting.fm/live/15318146/64k.mp3",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "MP3",
+          "priority": 20,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "90.7mixfm"
+      ]
+    },
+    {
+      "id": "rb_8bcd92c2",
+      "name": "哈尔滨音乐广播",
+      "category": "music",
+      "region": "黑龙江",
+      "tags": [
+        "music"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://stream.hrbtv.net/yypl/playlist.m3u8",
+          "protocol": "https",
+          "bitrate": 50,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "哈尔滨音乐广播"
+      ]
+    },
+    {
+      "id": "rb_3fa9f0d8",
+      "name": "爵士乐",
+      "category": "music",
+      "region": "北京",
+      "tags": [
+        "jazz"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://ec3.yesstreaming.net:3455/stream",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "MP3",
+          "priority": 51,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "爵士乐"
+      ]
+    },
+    {
+      "id": "rb_014c4e47",
+      "name": "流水潺潺",
+      "category": "life",
+      "region": "全国/网络",
+      "tags": [
+        "nature",
+        "relax"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://rscdn.ajmide.com/r_3141/nglive_3141.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "流水潺潺"
+      ]
+    },
+    {
+      "id": "rb_594b09bd",
+      "name": "人间卫视",
+      "category": "life",
+      "region": "全国/网络",
+      "tags": [],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "人间卫视"
+      ]
+    },
+    {
+      "id": "rb_00498bb2",
+      "name": "The Maestro Radio – China",
+      "category": "music",
+      "region": "上海",
+      "tags": [
+        "c-pop",
+        "chinese",
+        "mandopop"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://radio.themaestroradio.com/listen/maestro_china/radio.mp3",
+          "protocol": "https",
+          "bitrate": 192,
+          "codec": "MP3",
+          "priority": 51,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "The Maestro Radio – China"
+      ]
+    },
+    {
+      "id": "rb_a7fab695",
+      "name": "北京古典音乐广播",
+      "category": "music",
+      "region": "北京",
+      "tags": [],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://stream.zeno.fm/qa9punk6ynhvv",
+          "protocol": "https",
+          "bitrate": 128,
+          "codec": "MP3",
+          "priority": 24,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "北京古典音乐广播"
+      ]
+    },
+    {
+      "id": "rb_58acd0cd",
+      "name": "北京BTV新闻伴音",
+      "category": "news",
+      "region": "北京",
+      "tags": [
+        "tv"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://wstvcpudali.v.myalicdn.com/wstvcpud/udrmbtv9_1/index.m3u8?adapt=0&BR=audio",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "北京BTV新闻伴音"
+      ]
+    },
+    {
+      "id": "rb_e65b9f4c",
+      "name": "第一财经（一财官网线路）",
+      "category": "economy",
+      "region": "上海",
+      "tags": [
+        "economics"
+      ],
+      "language": "zh",
+      "adult": false,
+      "featured": true,
+      "lines": [
+        {
+          "url": "https://a1live.livecdn.yicai.com/live/yicai_radio.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "第一财经（一财官网线路）"
+      ]
+    },
+    {
+      "id": "rb_46342f4b",
+      "name": "佛山顺德广播",
+      "category": "news",
+      "region": "广东",
+      "tags": [
+        "information",
+        "music"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://radiopull.radiofoshan.com.cn/live/1400820947_BSID_44_audio.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "佛山顺德广播"
+      ]
+    },
+    {
+      "id": "rb_53bb5ef4",
+      "name": "蛤蜊讲故事",
+      "category": "culture",
+      "region": "全国/网络",
+      "tags": [
+        "children"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://rscdn.ajmide.com/r_2951/nglive_2951.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "蛤蜊讲故事"
+      ]
+    },
+    {
+      "id": "rb_17199754",
+      "name": "好学电台",
+      "category": "news",
+      "region": "全国/网络",
+      "tags": [
+        "news"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://rscdn.ajmide.com/r_3844/nglive_3844.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "好学电台"
+      ]
+    },
+    {
+      "id": "rb_91a42f6d",
+      "name": "吉林音乐广播 东北亚音乐台",
+      "category": "music",
+      "region": "吉林",
+      "tags": [
+        "music"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://live-jlr.jlntv.cn/live/fm927.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "吉林音乐广播 东北亚音乐台"
+      ]
+    },
+    {
+      "id": "rb_6621d0a4",
+      "name": "兰州交通音乐广播",
+      "category": "traffic",
+      "region": "甘肃",
+      "tags": [
+        "music"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://liveplus.lzr.com.cn/aac_jtyy/HD/live.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "兰州交通音乐广播"
+      ]
+    },
+    {
+      "id": "rb_d3df1f4b",
+      "name": "辽宁经济广播",
+      "category": "economy",
+      "region": "辽宁",
+      "tags": [
+        "87.6 fm",
+        "88.8 fm",
+        "89.5 fm",
+        "economics"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://rscdn.ajmide.com/r_1117/nglive_1117.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "辽宁经济广播"
+      ]
+    },
+    {
+      "id": "rb_7be5ab8a",
+      "name": "上海新闻广播 FM93.4 AM990",
+      "category": "news",
+      "region": "上海",
+      "tags": [],
+      "language": "zh",
+      "adult": false,
+      "featured": true,
+      "lines": [
+        {
+          "url": "https://ls-hw.qtfm.cn/live/270/64k.m3u8?format=aac",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "AAC",
+          "priority": 94,
+          "headers": {}
+        },
+        {
+          "url": "https://lhttp-hw.qtfm.cn/live/270/64k.mp3",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "MP3",
+          "priority": 50,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "上海新闻广播 FM93.4 AM990"
+      ]
+    },
+    {
+      "id": "rb_f61e44ed",
+      "name": "顺德音乐之声",
+      "category": "culture",
+      "region": "广东",
+      "tags": [
+        "culture",
+        "music",
+        "oldies"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://ls-hw.qtfm.cn/live/20500150/64k.m3u8?format=aac",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        },
+        {
+          "url": "https://lhttp.qtfm.cn/live/20500150/64k.mp3",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "MP3",
+          "priority": 50,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "顺德音乐之声",
+        "顺德音乐之声（HLS）"
+      ]
+    },
+    {
+      "id": "rb_76437e18",
+      "name": "一个个人私用的歌单",
+      "category": "life",
+      "region": "全国/网络",
+      "tags": [],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://stream.zeno.fm/rzsc1h2izunuv",
+          "protocol": "https",
+          "bitrate": 128,
+          "codec": "MP3",
+          "priority": 24,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "一个个人私用的歌单"
+      ]
+    },
+    {
+      "id": "rb_44f7e8c3",
+      "name": "主播读经典",
+      "category": "life",
+      "region": "全国/网络",
+      "tags": [],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://rscdn.ajmide.com/r_3169/nglive_3169.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "主播读经典"
+      ]
+    },
+    {
+      "id": "rb_24a8ee57",
+      "name": "Beijing Metro",
+      "category": "life",
+      "region": "全国/网络",
+      "tags": [
+        "china",
+        "cn",
+        "far-east"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://ls-hw.qtfm.cn/live/5022463/64k.m3u8?format=aac",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "AAC",
+          "priority": 94,
+          "headers": {}
+        },
+        {
+          "url": "https://lhttp.qingting.fm/live/5022463/64k.mp3",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "MP3",
+          "priority": 20,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "Beijing Metro"
+      ]
+    },
+    {
+      "id": "rb_892b8bae",
+      "name": "CCTV-7国防军事伴音",
+      "category": "news",
+      "region": "全国/网络",
+      "tags": [
+        "information",
+        "military",
+        "tv"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://piccpndali.v.myalicdn.com/audio/cctv7_2.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "CCTV-7国防军事伴音"
+      ]
+    },
+    {
+      "id": "rb_c25746cc",
+      "name": "house remix set2023",
+      "category": "life",
+      "region": "全国/网络",
+      "tags": [],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://stream.zeno.fm/seq238fmesytv",
+          "protocol": "https",
+          "bitrate": 128,
+          "codec": "MP3",
+          "priority": 24,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "house remix set2023"
+      ]
+    },
+    {
+      "id": "rb_0e375ab8",
+      "name": "179白陽經典",
+      "category": "life",
+      "region": "全国/网络",
+      "tags": [],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://stream.zeno.fm/v5169mx3cm8uv",
+          "protocol": "https",
+          "bitrate": 128,
+          "codec": "MP3",
+          "priority": 24,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "179白陽經典"
+      ]
+    },
+    {
+      "id": "rb_bfc9231c",
+      "name": "80后音悦台·河南网络电台",
+      "category": "life",
+      "region": "全国/网络",
+      "tags": [],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://play-radio-stream3.hndt.com/now/SFZeH2cb/chunklist.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "80后音悦台·河南网络电台"
+      ]
+    },
+    {
+      "id": "rb_594a0858",
+      "name": "风声电台",
+      "category": "life",
+      "region": "全国/网络",
+      "tags": [
+        "relax"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://rscdn.ajmide.com/r_3164/nglive_3164.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "风声电台"
+      ]
+    },
+    {
+      "id": "rb_be23aca1",
+      "name": "广西经济广播 970女主播电台",
+      "category": "economy",
+      "region": "广西",
+      "tags": [
+        "culture",
+        "music"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://ls-hw.qtfm.cn/live/1754/64k.m3u8?format=aac",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "AAC",
+          "priority": 94,
+          "headers": {}
+        },
+        {
+          "url": "https://ls-hw.qtfm.cn/live/1754.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "广西经济广播 970女主播电台（HLS）"
+      ]
+    },
+    {
+      "id": "rb_5717046d",
+      "name": "黑龙江卫视伴音",
+      "category": "life",
+      "region": "黑龙江",
+      "tags": [
+        "tv"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://piccpndali.v.myalicdn.com/audio/heilongjiang_2.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "黑龙江卫视伴音"
+      ]
+    },
+    {
+      "id": "rb_96c7720c",
+      "name": "华藏净宗弘化网净空老法师",
+      "category": "life",
+      "region": "全国/网络",
+      "tags": [],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://vod.amtb.de/liveedge/_definst_/smil:livetv.smil/chunklist_b828000.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "华藏净宗弘化网净空老法师"
+      ]
+    },
+    {
+      "id": "rb_cb3dc7c7",
+      "name": "李大爷9527",
+      "category": "music",
+      "region": "全国/网络",
+      "tags": [
+        "music"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://stream.zeno.fm/ijdx5orz8wqvv",
+          "protocol": "https",
+          "bitrate": 128,
+          "codec": "MP3",
+          "priority": 24,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "李大爷9527"
+      ]
+    },
+    {
+      "id": "rb_e020e342",
+      "name": "士兵突击",
+      "category": "life",
+      "region": "全国/网络",
+      "tags": [
+        "soldiers sortie"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://stream.zeno.fm/vs4zinqldp2vv",
+          "protocol": "https",
+          "bitrate": 128,
+          "codec": "MP3",
+          "priority": 24,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "士兵突击"
+      ]
+    },
+    {
+      "id": "rb_ec9184cf",
+      "name": "收音机无信号雪花音",
+      "category": "life",
+      "region": "全国/网络",
+      "tags": [],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://rscdn.ajmide.com/r_208/nglive_208.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "收音机无信号雪花音"
+      ]
+    },
+    {
+      "id": "rb_3420bcc6",
+      "name": "雨声电台",
+      "category": "life",
+      "region": "全国/网络",
+      "tags": [
+        "relax"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://rscdn.ajmide.com/r_3140/nglive_3140.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "雨声电台"
+      ]
+    },
+    {
+      "id": "rb_4c06d4e2",
+      "name": "越夜越动听",
+      "category": "life",
+      "region": "全国/网络",
+      "tags": [],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://rscdn.ajmide.com/r_3184/nglive_3184.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "越夜越动听"
+      ]
+    },
+    {
+      "id": "rb_991c605f",
+      "name": "CHTV百姓健康频道",
+      "category": "life",
+      "region": "北京",
+      "tags": [
+        "health",
+        "tv"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://p2hs.vzan.com/1532537644/njyq869272051046520219/live.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "CHTV百姓健康频道"
+      ]
+    },
+    {
+      "id": "rb_e312b524",
+      "name": "Radio Impetus 心动电台",
+      "category": "music",
+      "region": "辽宁",
+      "tags": [
+        "electronic",
+        "hits",
+        "music",
+        "pop",
+        "rock"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://ls-hw.qtfm.cn/live/20500161/64k.m3u8?format=aac",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "AAC",
+          "priority": 94,
+          "headers": {}
+        },
+        {
+          "url": "https://lhttp-hw.qtfm.cn/live/20500161/64k.mp3",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "MP3",
+          "priority": 49,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "Radio Impetus 心动电台"
+      ]
+    },
+    {
+      "id": "rb_ff661ee0",
+      "name": "Universal Health Radio (中文)",
+      "category": "news",
+      "region": "全国/网络",
+      "tags": [
+        "cdc",
+        "chinese",
+        "education",
+        "fda",
+        "health",
+        "news"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://radio.universalhealthradio.org/uhr-zh.mp3",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "MP3",
+          "priority": 49,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "Universal Health Radio (中文)"
+      ]
+    },
+    {
+      "id": "rb_265fb270",
+      "name": "1分钟推理",
+      "category": "culture",
+      "region": "全国/网络",
+      "tags": [
+        "culture",
+        "entertainment"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://rscdn.ajmide.com/r_3183/nglive_3183.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "1分钟推理"
+      ]
+    },
+    {
+      "id": "rb_16405613",
+      "name": "安徽交通广播",
+      "category": "traffic",
+      "region": "安徽",
+      "tags": [
+        "traffic"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://satellitepull.cnr.cn/live/wxahjtgb/playlist.m3u8",
+          "protocol": "https",
+          "bitrate": 222,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "安徽交通广播"
+      ]
+    },
+    {
+      "id": "rb_20eba4b5",
+      "name": "贝多芬电台",
+      "category": "culture",
+      "region": "全国/网络",
+      "tags": [
+        "classical"
+      ],
+      "language": "zh",
+      "adult": false,
+      "featured": true,
+      "lines": [
+        {
+          "url": "https://rscdn.ajmide.com/r_3145/nglive_3145.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "贝多芬电台"
+      ]
+    },
+    {
+      "id": "rb_1bb42d3d",
+      "name": "哈尔滨综合广播",
+      "category": "news",
+      "region": "黑龙江",
+      "tags": [
+        "news"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://stream.hrbtv.net/xwpl/playlist.m3u8",
+          "protocol": "https",
+          "bitrate": 53,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "哈尔滨综合广播"
+      ]
+    },
+    {
+      "id": "rb_75d7715b",
+      "name": "健康广播",
+      "category": "life",
+      "region": "全国/网络",
+      "tags": [],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://ls-hw.qtfm.cn/live/20470/64k.m3u8?format=aac",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "AAC",
+          "priority": 94,
+          "headers": {}
+        },
+        {
+          "url": "https://lhttp-hw.qtfm.cn/live/20470/64k.mp3",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "MP3",
+          "priority": 48,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "健康广播"
+      ]
+    },
+    {
+      "id": "rb_ae364ccf",
+      "name": "晋城交通广播",
+      "category": "traffic",
+      "region": "山西",
+      "tags": [
+        "traffic"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://ls-hw.qtfm.cn/live/1189/64k.m3u8?format=aac",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "AAC",
+          "priority": 94,
+          "headers": {}
+        },
+        {
+          "url": "https://lhttp.qtfm.cn/live/1189/64k.mp3",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "MP3",
+          "priority": 20,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "晋城交通广播"
+      ]
+    },
+    {
+      "id": "rb_0e2aa4b9",
+      "name": "辽宁交通广播",
+      "category": "traffic",
+      "region": "辽宁",
+      "tags": [
+        "traffic radio broadcast"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://rscdn.ajmide.com/r_1116/nglive_1116.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "辽宁交通广播"
+      ]
+    },
+    {
+      "id": "rb_2e1d6f94",
+      "name": "辽宁卫视伴音",
+      "category": "life",
+      "region": "辽宁",
+      "tags": [],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://piccpndali.v.myalicdn.com/audio/liaoning_2.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "辽宁卫视伴音"
+      ]
+    },
+    {
+      "id": "rb_ed2cc553",
+      "name": "长沙音乐广播",
+      "category": "music",
+      "region": "湖南",
+      "tags": [
+        "88.6",
+        "88.6 fm",
+        "folk",
+        "hits",
+        "music",
+        "pop"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://ls-hw.qtfm.cn/live/20847/64k.m3u8?format=aac",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "AAC",
+          "priority": 94,
+          "headers": {}
+        },
+        {
+          "url": "https://lhttp.qtfm.cn/live/20847/64k.mp3",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "MP3",
+          "priority": 48,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "长沙音乐广播"
+      ]
+    },
+    {
+      "id": "rb_d4843c3d",
+      "name": "AsiaFM HD音乐台",
+      "category": "music",
+      "region": "全国/网络",
+      "tags": [
+        "asiafm",
+        "china",
+        "music"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://ls-hw.qtfm.cn/live/15318341/64k.m3u8?format=aac",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "AAC",
+          "priority": 94,
+          "headers": {}
+        },
+        {
+          "url": "https://lhttp.qtfm.cn/live/15318341/64k.mp3",
+          "protocol": "https",
+          "bitrate": 64,
+          "codec": "MP3",
+          "priority": 20,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "AsiaFM HD音乐台【HTTPS】"
+      ]
+    },
+    {
+      "id": "rb_e5af9df0",
+      "name": "BRTV京津冀之声",
+      "category": "life",
+      "region": "北京",
+      "tags": [
+        "full service"
+      ],
+      "language": "zh",
+      "adult": false,
+      "lines": [
+        {
+          "url": "https://brtv-radiolive.rbc.cn/alive/fm1006.m3u8",
+          "protocol": "https",
+          "bitrate": 0,
+          "codec": "AAC",
+          "priority": 84,
+          "headers": {}
+        }
+      ],
+      "_mergedNames": [
+        "BRTV京津冀之声"
+      ]
+    }
+  ],
+  "blockTags": [
+    "adult",
+    "xxx",
+    "porn",
+    "nsfw",
+    "情色",
+    "成人",
+    "18+"
+  ],
+  "globalLines": []
+}

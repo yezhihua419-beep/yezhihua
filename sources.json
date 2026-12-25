@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "version": "2026.12.23.1",
+  "updatedAt": "2026-12-23T05:11:22.524Z",
+  "sources": [
+    {
+      "name": "红牛资源",
+      "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
+      "enabled": true
+    },
+    {
+      "name": "豪华资源",
+      "api": "https://hhzyapi.com/api.php/provide/vod/",
+      "enabled": true
+    },
+    {
+      "name": "魔都资源",
+      "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
+      "enabled": true
+    },
+    {
+      "name": "最大资源",
+      "api": "http://zuidazy.me/api.php/provide/vod/",
+      "enabled": true
+    },
+    {
+      "name": "光速资源",
+      "api": "https://api.guangsuapi.com/api.php/provide/vod/",
+      "enabled": true
+    },
+    {
+      "name": "速播资源",
+      "api": "https://subocj.com/api.php/provide/vod/",
+      "enabled": true
+    },
+    {
+      "name": "虎牙资源",
+      "api": "https://www.huyaapi.com/api.php/provide/vod/",
+      "enabled": true
+    },
+    {
+      "name": "百度云资源",
+      "api": "https://api.apibdzy.com/api.php/provide/vod/",
+      "enabled": true
+    },
+    {
+      "name": "无尽资源",
+      "api": "https://api.wujinapi.me/api.php/provide/vod/",
+      "enabled": true
+    },
+    {
+      "name": "360资源",
+      "api": "https://360zy.com/api.php/provide/vod/",
+      "enabled": true
+    }
+  ]
+}
