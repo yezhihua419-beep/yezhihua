@@ -1,15 +1,15 @@
 {
-  "version": "0.3.20",
-  "notes": "新增「听」电台：内置 151 个电台、多线路自动选择、全线路失败自动续台与返回上一台、失败线路健康降权、启动恢复上次播放、自定义 HTTPS 电台；修复 AsiaFM 等 HLS 电台起播失败、换线无效与缓冲卡顿：Windows 一律走 hls.js 并放宽预读和重试；修复 Windows 系统托盘图标空白：改用多尺寸合法 ICO 资源并保留 PNG 回退；界面可访问性与快捷操作：修复暗色主色按钮及蓝/青/紫/玫品牌色对比度，正文最小字号统一到 11px，补充焦点描边、减弱动效、Ctrl+K 命令面板与全局快捷键；下载中心支持按作品删除整季，点播看完后自动清理该集缓存；新增云飞影视网页源与「输入网址自动识别片源」（标准苹果CMS与内置网页规则、SSRF 校验、抽样可播才入库）",
-  "publishedAt": "2026-12-23T06:14:39Z",
+  "version": "0.3.28",
+  "notes": "新增 Windows「读」模块并与手机端对齐：书架/书单/多源搜索/换源/笔记书签/TTS 朗读/本地 TXT·EPUB/WebDAV 档案；接入番茄、七猫及第三方聚合源，支持跨源查重、换源后回到原章节、自动换源三态（关闭/仅异常救急/正常择优提示确认）、按锚点后剩余覆盖择优、自动换源记录与撤销；修复番茄榜单题材无效与书单详情返回；新增手机 ↔ Windows ↔ 电视本地直连同步（同一 Wi-Fi/热点/USB 网络共享）：手机为主库，覆盖片库、片源、红果收藏、观看进度、读模块、听模块（电台收藏/歌单/音乐元数据）及音乐文件双向增量；Windows 仅回写授权范围；修复同网扫描不到手机（mDNS 协议版本 pv=2 兼容）、红果收藏同步后 Windows 片库不显示、电视「立即同步」连旧端口失败；Windows 同步页新增失败原因/下一步诊断与重试/扫描/解除配对入口；球赛直播：Windows 播放中断自动换线与手动换线，播放区不再显示原始直播链接；电视端修复老 WebView 无法解析 pgs/sm 线路起播问题；体验与修复：发现页影视剧抓取流式上屏（首屏约 1 秒、整页约 6.5 秒）；备份恢复二次确认与恢复上一份数据；下载单集删除确认与看完自动清理；红果详情其他季与相关推荐；多屏同看比赛结束处理；对齐手机版成人开关（发现/搜索/详情/缓存隔离）；桌面安装包：移除 0.3.28 初版误打入的本地运行缓存与数据库，setup 从 697MB 降至 189MB，app.asar 从 519.8MB 降至 0.1MB；新增 asar 泄漏/体积打包守卫；更新包下载后校验 sha256",
+  "publishedAt": "2026-12-26T10:14:55Z",
   "installer": {
-    "url": "https://gh-proxy.com/https://github.com/yezhihua419-beep/yezhihua/releases/download/desktop-v0.3.20/homestream-desktop-setup-0.3.20-x64.exe",
-    "size": 274534310,
-    "sha256": "48797652fccebdba30481c00107572ef239c84789eb21decfc54bd3b5f4c2a4f"
+    "url": "https://gh-proxy.com/https://github.com/yezhihua419-beep/yezhihua/releases/download/desktop-v0.3.28/homestream-desktop-setup-0.3.28-x64.exe",
+    "size": 189089271,
+    "sha256": "4518d1546fdfd69380a48cbce84f88715e6a4354dd8c0d902f526cda5515f55d"
   },
   "portable": {
-    "url": "https://gh-proxy.com/https://github.com/yezhihua419-beep/yezhihua/releases/download/desktop-v0.3.20/homestream-desktop-portable-0.3.20-x64.exe",
-    "size": 274306658,
-    "sha256": "f0b12be3d80272c2a2688a91a938b1c199494e6bdb9ad70ad00d25822eb928eb"
+    "url": "https://gh-proxy.com/https://github.com/yezhihua419-beep/yezhihua/releases/download/desktop-v0.3.28/homestream-desktop-portable-0.3.28-x64.exe",
+    "size": 188861613,
+    "sha256": "2e9f18d77e0f327f2e7bf7199b92cccdfaedb126e85e48c53ec0fc11ca0b23f4"
   }
 }
