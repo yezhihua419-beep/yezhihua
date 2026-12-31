@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "version": "2026.12.24.1",
+  "updatedAt": "2026-12-24T00:00:00.000Z",
+  "sources": [
+    {
+      "id": "musicapi_qq",
+      "name": "QQ音乐·完整",
+      "adapter": "musicapi",
+      "enabled": true,
+      "priority": 100,
+      "baseUrl": "https://music.op.wiki",
+      "timeoutMs": 12000,
+      "maxQuality": "320K",
+      "license": "商业平台曲目，版权归原权利人；通过第三方解析服务检索与播放，仅用于个人使用",
+      "licenseUrl": "https://y.qq.com/",
+      "attribution": "QQ音乐",
+      "homepage": "https://y.qq.com",
+      "note": "完整曲目聚合解析（tencent），VIP/版权曲目可返回 320K 完整音频",
+      "tags": [
+        "商业平台",
+        "完整曲目",
+        "中文",
+        "搜索"
+      ],
+      "options": {
+        "platform": "tencent",
+        "quality": "high"
+      }
+    },
+    {
+      "id": "musicapi_apple",
+      "name": "Apple Music·完整",
+      "adapter": "musicapi",
+      "enabled": true,
+      "priority": 99,
+      "baseUrl": "https://music.op.wiki",
+      "timeoutMs": 12000,
+      "maxQuality": "320K",
+      "license": "商业平台曲目，版权归原权利人；通过第三方解析服务检索与播放，仅用于个人使用",
+      "licenseUrl": "https://music.apple.com/",
+      "attribution": "Apple Music",
+      "homepage": "https://music.apple.com",
+      "note": "完整曲目聚合解析（applemusic），周杰伦等版权曲库完整，通常为 256K AAC",
+      "tags": [
+        "商业平台",
+        "完整曲目",
+        "中文",
+        "搜索"
+      ],
+      "options": {
+        "platform": "applemusic",
+        "quality": "high"
+      }
+    },
+    {
+      "id": "musicapi_netease",
+      "name": "网易云·完整",
+      "adapter": "musicapi",
+      "enabled": true,
+      "priority": 98,
+      "baseUrl": "https://music.op.wiki",
+      "timeoutMs": 12000,
+      "maxQuality": "320K",
+      "license": "商业平台曲目，版权归原权利人；通过第三方解析服务检索与播放，仅用于个人使用",
+      "licenseUrl": "https://music.163.com/",
+      "attribution": "网易云音乐",
+      "homepage": "https://music.163.com",
+      "note": "完整曲目聚合解析（netease），作为 QQ/Apple 缺歌时的补充",
+      "tags": [
+        "商业平台",
+        "完整曲目",
+        "中文",
+        "搜索"
+      ],
+      "options": {
+        "platform": "netease",
+        "quality": "high"
+      }
+    },
+    {
+      "id": "migu",
+      "name": "咪咕音乐",
+      "adapter": "migu",
+      "enabled": true,
+      "priority": 97,
+      "baseUrl": "https://c.musicapp.migu.cn",
+      "timeoutMs": 10000,
+      "maxQuality": "320K",
+      "license": "商业平台曲目，版权归原权利人；仅用于个人检索、试听与站外跳转",
+      "licenseUrl": "https://music.migu.cn/",
+      "attribution": "咪咕音乐",
+      "homepage": "https://music.migu.cn",
+      "note": "免登录官方 H5 接口；完整 320K MP3 + 带时间轴歌词，不把试听当完整曲目",
+      "tags": [
+        "商业平台",
+        "中文",
+        "完整曲目",
+        "搜索"
+      ],
+      "options": {}
+    },
+    {
+      "id": "netease",
+      "name": "网易云音乐·公开",
+      "adapter": "netease",
+      "enabled": true,
+      "priority": 45,
+      "baseUrl": "https://music.163.com",
+      "timeoutMs": 10000,
+      "maxQuality": "128K",
+      "license": "商业平台曲目，版权归原权利人；仅用于个人检索、试听与站外跳转",
+      "licenseUrl": "https://music.163.com/",
+      "attribution": "网易云音乐",
+      "homepage": "https://music.163.com",
+      "note": "旧公开接口兜底源；VIP/下架曲目可能只有试听，主源不可用时自动换源",
+      "tags": [
+        "商业平台",
+        "中文",
+        "搜索"
+      ],
+      "options": {}
+    },
+    {
+      "id": "qqmusic",
+      "name": "QQ音乐·公开",
+      "adapter": "qq",
+      "enabled": true,
+      "priority": 43,
+      "baseUrl": "https://c.y.qq.com",
+      "timeoutMs": 10000,
+      "maxQuality": "128K",
+      "license": "商业平台曲目，版权归原权利人；仅用于个人检索、试听与站外跳转",
+      "licenseUrl": "https://y.qq.com/",
+      "attribution": "QQ音乐",
+      "homepage": "https://y.qq.com",
+      "note": "旧 smartbox 搜索兜底；匿名 vkey 对部分版权曲目为空，优先由 QQ音乐·完整 解析",
+      "tags": [
+        "商业平台",
+        "中文",
+        "搜索"
+      ],
+      "options": {}
+    },
+    {
+      "id": "kuwo",
+      "name": "酷我音乐·公开",
+      "adapter": "kuwo",
+      "enabled": true,
+      "priority": 41,
+      "baseUrl": "https://search.kuwo.cn",
+      "timeoutMs": 10000,
+      "maxQuality": "128K",
+      "license": "商业平台曲目，版权归原权利人；仅用于个人检索、试听与站外跳转",
+      "licenseUrl": "https://www.kuwo.cn/",
+      "attribution": "酷我音乐",
+      "homepage": "https://www.kuwo.cn",
+      "note": "旧 r.s 搜索 + anti.s 解析兜底；部分版权曲目匿名仅返回试听片段",
+      "tags": [
+        "商业平台",
+        "中文",
+        "搜索"
+      ],
+      "options": {}
+    }
+  ]
+}
