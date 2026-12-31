@@ -1,15 +1,15 @@
 {
-  "version": "0.3.30",
-  "notes": "新增启动自动检查更新：桌面启动后台静默检查，有新版本时在首页/设置显示非阻塞更新提示，更新入口单主按钮按「检查更新 → 下载更新(显示进度) → 立即安装」流转，不再需要手动先点检查；安装包下载后强制校验 sha256；桌面/安卓/电视发现页新增「猜你喜欢」本机片库推荐（按收藏、最近观看题材打分过滤已看，离线与空态也可用，推荐卡显示推荐理由）；球赛直播 JRS 线路稳定性增强：30 分钟内过期线路页缓存兜底、上次首帧成功线路优先、错误重试清入口缓存，诊断记录最近失败阶段与时间，结构巡检扩至 3 场；阅读新增「墨水屏」主题（中性浅灰底+纯黑正文，双端 10 主题），阅读主题选项补齐无障碍选中语义，新增 Android 首帧冷启动耗时基线；拆分电视音乐弹窗、Windows 播放器工具与阅读弹窗三个大文件（体量基线 18→15）；CI 补充桌面更新、发现推荐、阅读主题回归测试。",
-  "publishedAt": "2026-12-27T13:10:34Z",
+  "version": "0.3.31",
+  "notes": "新增应用内意见反馈：「我的 - 关于与更新 - 问题与建议」支持邮件（Yezhihua_yzh@163.com）或 GitHub Issue 提交，可预览/取消脱敏诊断信息，不自动上传；多屏同看：当前比赛底部控制条改为操作时显示、停止操作后自动隐藏（暂停或异常时保持显示），减少对比赛画面的遮挡；更新通道切换到 GitHub 公开仓库 yezhihua419-beep/homestream，后续版本从新仓库检查更新",
+  "publishedAt": "2026-12-31T04:56:53Z",
   "installer": {
-    "url": "https://gh-proxy.com/https://github.com/yezhihua419-beep/yezhihua/releases/download/desktop-v0.3.30/homestream-desktop-setup-0.3.30-x64.exe",
-    "size": 189188978,
-    "sha256": "19bee728107ccf6765ff188d01b71071d1cea86694bd4fb5b26d0ffd3c74ad80"
+    "url": "https://gh-proxy.com/https://github.com/yezhihua419-beep/yezhihua/releases/download/desktop-v0.3.31/homestream-desktop-setup-0.3.31-x64.exe",
+    "size": 189216664,
+    "sha256": "acdeb4c0605d61e8ac9e7054e4eb90b004bb0ef3e82ec42bece11cbb37329165"
   },
   "portable": {
-    "url": "https://gh-proxy.com/https://github.com/yezhihua419-beep/yezhihua/releases/download/desktop-v0.3.30/homestream-desktop-portable-0.3.30-x64.exe",
-    "size": 188961309,
-    "sha256": "27adac5829b750061b69257804546d0130d317af22e0c63d10a45eca3a1a7752"
+    "url": "https://gh-proxy.com/https://github.com/yezhihua419-beep/yezhihua/releases/download/desktop-v0.3.31/homestream-desktop-portable-0.3.31-x64.exe",
+    "size": 188989005,
+    "sha256": "a247c98deb5ceee78a8e17da1d3936cdf36cb70c84b0ad6e03c10e25d2cd41cc"
   }
 }
